@@ -417,7 +417,10 @@
       "name": "Patacona carne o pollo 🔥",
       "desc": "Carne o pollo desmechado, maíz tierno, queso, ensalada, salsa de la casa, champiñones + papa francesa",
       "price": 22900,
-      "icon": "🟡"
+      "icon": "🟡",
+      "available": true,
+      "image": "./Images/1796171737325-Patacona-mixta.jpg",
+      "imagePosition": "56% 58%"
     },
     {
       "id": 39,
@@ -1084,5 +1087,5 @@
       "imagePosition": "50% 74%"
     }
   ],
-  "updatedAt": 1796171705068
+  "updatedAt": 1796171738977
 }

@@ -393,7 +393,10 @@
       "name": "Colombian Fusion",
       "desc": "Salchicha, chorizo, queso + papa",
       "price": 17900,
-      "icon": "🍟"
+      "icon": "🍟",
+      "available": true,
+      "image": "./Images/1796171703386-salchipapa.jpg",
+      "imagePosition": "26% 53%"
     },
     {
       "id": 92,
@@ -1081,5 +1084,5 @@
       "imagePosition": "50% 74%"
     }
   ],
-  "updatedAt": 1794966901092
+  "updatedAt": 1796171705068
 }
